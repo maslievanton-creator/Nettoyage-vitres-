@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Nettoyage de Vitres</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h2>Nettoyage de Vitres</h2>
+  <a href="#devis">Devis</a>
+</header>
+
+<section class="hero">
+  <h1>Vitres propres. Résultat impeccable.</h1>
+  <p>Particuliers & professionnels</p>
+  <a href="#devis" class="btn">Devis gratuit</a>
+</section>
+
+<section>
+  <h3>Services</h3>
+  <ul>
+    <li>Maisons & appartements</li>
+    <li>Magasins</li>
+    <li>Bureaux</li>
+    <li>Entretien régulier</li>
+  </ul>
+</section>
+
+<section id="devis">
+  <h3>Demande de devis</h3>
+  <form onsubmit="envoyer(event)">
+    <input type="text" placeholder="Nom" required>
+    <input type="tel" placeholder="Téléphone" required>
+    <textarea placeholder="Votre besoin" required></textarea>
+    <button>Envoyer</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2025 Nettoyage de Vitres</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
